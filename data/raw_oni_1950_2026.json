@@ -5524,5 +5524,11 @@
     "year": 2026,
     "sst_total": 29.28,
     "sst_anomaly": 2.51
+  },
+  {
+    "season": "SON",
+    "year": 2026,
+    "sst_total": 29.44,
+    "sst_anomaly": 2.73
   }
 ]
