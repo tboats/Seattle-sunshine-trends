@@ -4,8 +4,8 @@
     "latitude": 47.6062,
     "longitude": -122.3321,
     "period": "1950-2026",
-    "generated_at": "2026-12-07T18:58:51.096580",
-    "total_days_analyzed": 28100
+    "generated_at": "2026-12-08T18:01:10.609941",
+    "total_days_analyzed": 28101
   },
   "trends": {
     "total_sun_hours": {
@@ -2306,24 +2306,24 @@
     },
     {
       "year": 2026,
-      "days_count": 341,
+      "days_count": 342,
       "is_complete_year": false,
-      "total_sun_hours": 2714.3,
-      "avg_sun_hours_per_day": 7.96,
-      "avg_sun_pct_daylight": 60.5,
-      "avg_cloud_pct": 60.8,
+      "total_sun_hours": 2716.0,
+      "avg_sun_hours_per_day": 7.94,
+      "avg_sun_pct_daylight": 60.4,
+      "avg_cloud_pct": 60.9,
       "total_rad_gj": 4.63,
-      "total_precip_in": 30.01,
+      "total_precip_in": 30.07,
       "avg_tmax_f": 61.3,
       "clear_days": 68,
       "partly_cloudy_days": 123,
-      "cloudy_days": 150,
+      "cloudy_days": 151,
       "any_sun_days": 191,
-      "sun_break_days": 294,
+      "sun_break_days": 295,
       "half_sunny_days": 221,
       "mostly_sunny_days": 169,
       "glorious_days": 143,
-      "dry_days": 223,
+      "dry_days": 224,
       "oni_annual_avg": 1.15,
       "oni_winter_djf": -0.39,
       "enso_phase": "Super El Ni\u00f1o"
@@ -6938,18 +6938,18 @@
   ],
   "year_2026_analysis": {
     "year": 2026,
-    "days_recorded": 341,
+    "days_recorded": 342,
     "start_date": "2026-01-01",
-    "end_date": "2026-12-07",
-    "sun_hours_ytd": 2714.3,
+    "end_date": "2026-12-08",
+    "sun_hours_ytd": 2716.0,
     "clear_days_ytd": 68,
     "any_sun_days_ytd": 191,
-    "precip_in_ytd": 30.01,
+    "precip_in_ytd": 30.07,
     "oni_djf": -0.39,
     "oni_latest": 1.8,
     "historical_avg_sun_thru_day_of_year": null,
-    "historical_avg_sun_ytd": 2969.5,
-    "anomaly_hours_ytd": -255.1,
-    "anomaly_pct_ytd": -8.6
+    "historical_avg_sun_ytd": 2973.5,
+    "anomaly_hours_ytd": -257.6,
+    "anomaly_pct_ytd": -8.7
   }
 }
