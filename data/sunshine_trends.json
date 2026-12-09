@@ -4,8 +4,8 @@
     "latitude": 47.6062,
     "longitude": -122.3321,
     "period": "1950-2026",
-    "generated_at": "2026-12-08T18:01:10.609941",
-    "total_days_analyzed": 28101
+    "generated_at": "2026-12-09T20:30:33.845221",
+    "total_days_analyzed": 28102
   },
   "trends": {
     "total_sun_hours": {
@@ -2306,18 +2306,18 @@
     },
     {
       "year": 2026,
-      "days_count": 342,
+      "days_count": 343,
       "is_complete_year": false,
-      "total_sun_hours": 2716.0,
-      "avg_sun_hours_per_day": 7.94,
-      "avg_sun_pct_daylight": 60.4,
-      "avg_cloud_pct": 60.9,
+      "total_sun_hours": 2717.3,
+      "avg_sun_hours_per_day": 7.92,
+      "avg_sun_pct_daylight": 60.2,
+      "avg_cloud_pct": 61.0,
       "total_rad_gj": 4.63,
-      "total_precip_in": 30.07,
+      "total_precip_in": 30.22,
       "avg_tmax_f": 61.3,
       "clear_days": 68,
       "partly_cloudy_days": 123,
-      "cloudy_days": 151,
+      "cloudy_days": 152,
       "any_sun_days": 191,
       "sun_break_days": 295,
       "half_sunny_days": 221,
@@ -6938,18 +6938,18 @@
   ],
   "year_2026_analysis": {
     "year": 2026,
-    "days_recorded": 342,
+    "days_recorded": 343,
     "start_date": "2026-01-01",
-    "end_date": "2026-12-08",
-    "sun_hours_ytd": 2716.0,
+    "end_date": "2026-12-09",
+    "sun_hours_ytd": 2717.3,
     "clear_days_ytd": 68,
     "any_sun_days_ytd": 191,
-    "precip_in_ytd": 30.07,
+    "precip_in_ytd": 30.22,
     "oni_djf": -0.39,
     "oni_latest": 1.8,
     "historical_avg_sun_thru_day_of_year": null,
-    "historical_avg_sun_ytd": 2973.5,
-    "anomaly_hours_ytd": -257.6,
+    "historical_avg_sun_ytd": 2977.0,
+    "anomaly_hours_ytd": -259.7,
     "anomaly_pct_ytd": -8.7
   }
 }
