@@ -4,8 +4,8 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     "latitude": 47.6062,
     "longitude": -122.3321,
     "period": "1950-2026",
-    "generated_at": "2026-12-17T12:46:40.301493",
-    "total_days_analyzed": 28110
+    "generated_at": "2026-12-18T12:25:31.923074",
+    "total_days_analyzed": 28111
   },
   "trends": {
     "total_sun_hours": {
@@ -2306,20 +2306,20 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     },
     {
       "year": 2026,
-      "days_count": 351,
+      "days_count": 352,
       "is_complete_year": false,
-      "total_sun_hours": 2730.9,
-      "avg_sun_hours_per_day": 7.78,
-      "avg_sun_pct_daylight": 59.3,
-      "avg_cloud_pct": 61.5,
+      "total_sun_hours": 2732.5,
+      "avg_sun_hours_per_day": 7.76,
+      "avg_sun_pct_daylight": 59.2,
+      "avg_cloud_pct": 61.6,
       "total_rad_gj": 4.66,
-      "total_precip_in": 32.21,
-      "avg_tmax_f": 61.0,
+      "total_precip_in": 32.72,
+      "avg_tmax_f": 60.9,
       "clear_days": 68,
       "partly_cloudy_days": 125,
-      "cloudy_days": 158,
+      "cloudy_days": 159,
       "any_sun_days": 193,
-      "sun_break_days": 299,
+      "sun_break_days": 300,
       "half_sunny_days": 222,
       "mostly_sunny_days": 170,
       "glorious_days": 144,
@@ -6938,18 +6938,18 @@ window.SEATTLE_SUNSHINE_TRENDS = {
   ],
   "year_2026_analysis": {
     "year": 2026,
-    "days_recorded": 351,
+    "days_recorded": 352,
     "start_date": "2026-01-01",
-    "end_date": "2026-12-17",
-    "sun_hours_ytd": 2730.9,
+    "end_date": "2026-12-18",
+    "sun_hours_ytd": 2732.5,
     "clear_days_ytd": 68,
     "any_sun_days_ytd": 193,
-    "precip_in_ytd": 32.21,
+    "precip_in_ytd": 32.72,
     "oni_djf": -0.39,
     "oni_latest": 1.8,
     "historical_avg_sun_thru_day_of_year": null,
-    "historical_avg_sun_ytd": 3007.9,
-    "anomaly_hours_ytd": -277.0,
-    "anomaly_pct_ytd": -9.2
+    "historical_avg_sun_ytd": 3011.9,
+    "anomaly_hours_ytd": -279.4,
+    "anomaly_pct_ytd": -9.3
   }
 };
