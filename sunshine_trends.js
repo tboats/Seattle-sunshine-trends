@@ -4,34 +4,34 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     "latitude": 47.6062,
     "longitude": -122.3321,
     "period": "1950-2026",
-    "generated_at": "2026-12-30T13:58:54.049700",
-    "total_days_analyzed": 28123
+    "generated_at": "2026-12-31T14:14:03.437354",
+    "total_days_analyzed": 28124
   },
   "trends": {
     "total_sun_hours": {
       "mann_kendall": {
-        "S": -360,
-        "var_S": 49716.67,
-        "z": -1.6101,
-        "p_value": 0.10738,
-        "tau": -0.1263,
+        "S": -436,
+        "var_S": 51692.67,
+        "z": -1.9133,
+        "p_value": 0.05571,
+        "tau": -0.149,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": -1.3364,
-      "sens_slope_per_decade": -13.36,
-      "sens_intercept": 5734.55,
-      "start_fitted_1950": 3128.6,
-      "end_fitted_2025": 3028.3,
-      "net_fitted_change_75yr": -100.2
+      "sens_slope_per_year": -1.5714,
+      "sens_slope_per_decade": -15.71,
+      "sens_intercept": 6198.33,
+      "start_fitted_1950": 3134.1,
+      "end_fitted_2025": 3016.2,
+      "net_fitted_change_75yr": -117.9
     },
     "clear_days": {
       "mann_kendall": {
-        "S": 29,
-        "var_S": 49629.67,
-        "z": 0.1257,
-        "p_value": 0.89998,
-        "tau": 0.0102,
+        "S": 62,
+        "var_S": 51604.67,
+        "z": 0.2685,
+        "p_value": 0.7883,
+        "tau": 0.0212,
         "trend": "no_trend",
         "significant_95": false
       },
@@ -44,156 +44,156 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     },
     "any_sun_days": {
       "mann_kendall": {
-        "S": 94,
-        "var_S": 49646.0,
-        "z": 0.4174,
-        "p_value": 0.67639,
-        "tau": 0.033,
+        "S": 162,
+        "var_S": 51622.0,
+        "z": 0.7086,
+        "p_value": 0.47857,
+        "tau": 0.0554,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": 0.037,
-      "sens_slope_per_decade": 0.37,
-      "sens_intercept": 102.59,
-      "start_fitted_1950": 174.7,
-      "end_fitted_2025": 177.5,
-      "net_fitted_change_75yr": 2.8
+      "sens_slope_per_year": 0.0625,
+      "sens_slope_per_decade": 0.62,
+      "sens_intercept": 51.94,
+      "start_fitted_1950": 173.8,
+      "end_fitted_2025": 178.5,
+      "net_fitted_change_75yr": 4.7
     },
     "sun_break_days": {
       "mann_kendall": {
-        "S": 14,
-        "var_S": 49541.33,
-        "z": 0.0584,
-        "p_value": 0.95342,
-        "tau": 0.0049,
+        "S": -51,
+        "var_S": 51516.33,
+        "z": -0.2203,
+        "p_value": 0.82564,
+        "tau": -0.0174,
         "trend": "no_trend",
         "significant_95": false
       },
       "sens_slope_per_year": 0.0,
       "sens_slope_per_decade": 0.0,
-      "sens_intercept": 320.0,
-      "start_fitted_1950": 320.0,
-      "end_fitted_2025": 320.0,
+      "sens_intercept": 319.0,
+      "start_fitted_1950": 319.0,
+      "end_fitted_2025": 319.0,
       "net_fitted_change_75yr": 0.0
     },
     "half_sunny_days": {
       "mann_kendall": {
-        "S": -288,
-        "var_S": 49611.33,
-        "z": -1.2885,
-        "p_value": 0.19756,
-        "tau": -0.1011,
+        "S": -364,
+        "var_S": 51587.33,
+        "z": -1.5982,
+        "p_value": 0.11,
+        "tau": -0.1244,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": -0.0968,
-      "sens_slope_per_decade": -0.97,
-      "sens_intercept": 455.65,
-      "start_fitted_1950": 266.9,
-      "end_fitted_2025": 259.6,
-      "net_fitted_change_75yr": -7.3
+      "sens_slope_per_year": -0.1273,
+      "sens_slope_per_decade": -1.27,
+      "sens_intercept": 514.75,
+      "start_fitted_1950": 266.5,
+      "end_fitted_2025": 257.0,
+      "net_fitted_change_75yr": -9.5
     },
     "mostly_sunny_days": {
       "mann_kendall": {
-        "S": -447,
-        "var_S": 49658.33,
-        "z": -2.0014,
-        "p_value": 0.04535,
-        "tau": -0.1568,
+        "S": -523,
+        "var_S": 51634.33,
+        "z": -2.2972,
+        "p_value": 0.02161,
+        "tau": -0.1787,
         "trend": "decreasing",
         "significant_95": true
       },
-      "sens_slope_per_year": -0.1739,
-      "sens_slope_per_decade": -1.74,
-      "sens_intercept": 563.91,
-      "start_fitted_1950": 224.8,
-      "end_fitted_2025": 211.8,
-      "net_fitted_change_75yr": -13.0
+      "sens_slope_per_year": -0.2045,
+      "sens_slope_per_decade": -2.04,
+      "sens_intercept": 624.84,
+      "start_fitted_1950": 226.1,
+      "end_fitted_2025": 210.7,
+      "net_fitted_change_75yr": -15.3
     },
     "glorious_days": {
       "mann_kendall": {
-        "S": 296,
-        "var_S": 49677.33,
-        "z": 1.3236,
-        "p_value": 0.18565,
-        "tau": 0.1039,
+        "S": 278,
+        "var_S": 51650.67,
+        "z": 1.2188,
+        "p_value": 0.22291,
+        "tau": 0.095,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": 0.1333,
-      "sens_slope_per_decade": 1.33,
-      "sens_intercept": -114.13,
-      "start_fitted_1950": 145.8,
-      "end_fitted_2025": 155.8,
-      "net_fitted_change_75yr": 10.0
+      "sens_slope_per_year": 0.1207,
+      "sens_slope_per_decade": 1.21,
+      "sens_intercept": -89.38,
+      "start_fitted_1950": 146.0,
+      "end_fitted_2025": 155.0,
+      "net_fitted_change_75yr": 9.1
     },
     "cloudy_days": {
       "mann_kendall": {
-        "S": -93,
-        "var_S": 49660.33,
-        "z": -0.4128,
-        "p_value": 0.67972,
-        "tau": -0.0326,
+        "S": -161,
+        "var_S": 51636.33,
+        "z": -0.7041,
+        "p_value": 0.48136,
+        "tau": -0.055,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": -0.0339,
-      "sens_slope_per_decade": -0.34,
-      "sens_intercept": 257.31,
-      "start_fitted_1950": 191.2,
-      "end_fitted_2025": 188.7,
-      "net_fitted_change_75yr": -2.5
+      "sens_slope_per_year": -0.0588,
+      "sens_slope_per_decade": -0.59,
+      "sens_intercept": 306.06,
+      "start_fitted_1950": 191.4,
+      "end_fitted_2025": 187.0,
+      "net_fitted_change_75yr": -4.4
     },
     "dry_days": {
       "mann_kendall": {
-        "S": 878,
-        "var_S": 49662.67,
-        "z": 3.9354,
-        "p_value": 8e-05,
-        "tau": 0.3081,
+        "S": 954,
+        "var_S": 51638.67,
+        "z": 4.1938,
+        "p_value": 3e-05,
+        "tau": 0.326,
         "trend": "increasing",
         "significant_95": true
       },
-      "sens_slope_per_year": 0.4231,
-      "sens_slope_per_decade": 4.23,
-      "sens_intercept": -663.54,
-      "start_fitted_1950": 161.5,
-      "end_fitted_2025": 193.2,
-      "net_fitted_change_75yr": 31.7
+      "sens_slope_per_year": 0.4516,
+      "sens_slope_per_decade": 4.52,
+      "sens_intercept": -720.48,
+      "start_fitted_1950": 160.1,
+      "end_fitted_2025": 194.0,
+      "net_fitted_change_75yr": 33.9
     },
     "total_rad_gj": {
       "mann_kendall": {
-        "S": -52,
-        "var_S": 49652.67,
-        "z": -0.2289,
-        "p_value": 0.81897,
-        "tau": -0.0182,
+        "S": 0,
+        "var_S": 51628.67,
+        "z": 0.0,
+        "p_value": 1.0,
+        "tau": 0.0,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": -0.0002,
-      "sens_slope_per_decade": -0.0,
-      "sens_intercept": 4.82,
-      "start_fitted_1950": 4.4,
-      "end_fitted_2025": 4.4,
-      "net_fitted_change_75yr": -0.0
+      "sens_slope_per_year": 0.0,
+      "sens_slope_per_decade": 0.0,
+      "sens_intercept": 4.48,
+      "start_fitted_1950": 4.5,
+      "end_fitted_2025": 4.5,
+      "net_fitted_change_75yr": 0.0
     },
     "avg_cloud_pct": {
       "mann_kendall": {
-        "S": -52,
-        "var_S": 49685.33,
-        "z": -0.2288,
-        "p_value": 0.81902,
-        "tau": -0.0182,
+        "S": -101,
+        "var_S": 51660.33,
+        "z": -0.44,
+        "p_value": 0.65996,
+        "tau": -0.0345,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": -0.0034,
-      "sens_slope_per_decade": -0.03,
-      "sens_intercept": 71.45,
-      "start_fitted_1950": 64.8,
-      "end_fitted_2025": 64.6,
-      "net_fitted_change_75yr": -0.3
+      "sens_slope_per_year": -0.0062,
+      "sens_slope_per_decade": -0.06,
+      "sens_intercept": 77.03,
+      "start_fitted_1950": 64.9,
+      "end_fitted_2025": 64.5,
+      "net_fitted_change_75yr": -0.5
     }
   },
   "seasonal_trends": {
@@ -313,12 +313,12 @@ window.SEATTLE_SUNSHINE_TRENDS = {
   "enso_attribution": {
     "regression": {
       "formula": "Total_Sun_Hours = b0 + b1*(Year - 1950) + b2*(Winter_ONI)",
-      "b0_baseline_1950": 3114.8469,
-      "b1_secular_slope_hrs_per_yr": -1.3395,
-      "b1_secular_slope_hrs_per_decade": -13.39,
-      "b2_enso_sensitivity_hrs_per_degC": 4.353,
-      "r2": 0.0542,
-      "interpretation": "Holding ENSO constant, Seattle's secular climate warming trend adds ~-13.4 hours of sunshine per decade. Each +1.0\u00b0C winter El Ni\u00f1o anomaly contributes ~4.4 additional sunshine hours to the year."
+      "b0_baseline_1950": 3121.2091,
+      "b1_secular_slope_hrs_per_yr": -1.5934,
+      "b1_secular_slope_hrs_per_decade": -15.93,
+      "b2_enso_sensitivity_hrs_per_degC": 5.7894,
+      "r2": 0.0747,
+      "interpretation": "Holding ENSO constant, Seattle's secular climate warming trend adds ~-15.9 hours of sunshine per decade. Each +1.0\u00b0C winter El Ni\u00f1o anomaly contributes ~5.8 additional sunshine hours to the year."
     },
     "stats_by_phase": {
       "La Ni\u00f1a": {
@@ -357,11 +357,11 @@ window.SEATTLE_SUNSHINE_TRENDS = {
         "avg_precip_in": 57.46
       },
       "Super El Ni\u00f1o": {
-        "count": 6,
-        "avg_sun_hours": 3069.7,
-        "avg_clear_days": 59.8,
-        "avg_any_sun_days": 169.3,
-        "avg_precip_in": 55.18
+        "count": 7,
+        "avg_sun_hours": 3025.2,
+        "avg_clear_days": 61.0,
+        "avg_any_sun_days": 173.1,
+        "avg_precip_in": 52.4
       }
     }
   },
@@ -2306,24 +2306,24 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     },
     {
       "year": 2026,
-      "days_count": 364,
-      "is_complete_year": false,
-      "total_sun_hours": 2753.3,
+      "days_count": 365,
+      "is_complete_year": true,
+      "total_sun_hours": 2758.3,
       "avg_sun_hours_per_day": 7.56,
       "avg_sun_pct_daylight": 57.9,
       "avg_cloud_pct": 62.4,
-      "total_rad_gj": 4.69,
-      "total_precip_in": 35.66,
+      "total_rad_gj": 4.7,
+      "total_precip_in": 35.7,
       "avg_tmax_f": 60.4,
       "clear_days": 68,
       "partly_cloudy_days": 128,
-      "cloudy_days": 168,
+      "cloudy_days": 169,
       "any_sun_days": 196,
-      "sun_break_days": 308,
-      "half_sunny_days": 223,
+      "sun_break_days": 309,
+      "half_sunny_days": 224,
       "mostly_sunny_days": 170,
       "glorious_days": 144,
-      "dry_days": 230,
+      "dry_days": 229,
       "oni_annual_avg": 1.15,
       "oni_winter_djf": -0.39,
       "enso_phase": "Super El Ni\u00f1o"
@@ -6938,18 +6938,18 @@ window.SEATTLE_SUNSHINE_TRENDS = {
   ],
   "year_2026_analysis": {
     "year": 2026,
-    "days_recorded": 364,
+    "days_recorded": 365,
     "start_date": "2026-01-01",
-    "end_date": "2026-12-30",
-    "sun_hours_ytd": 2753.3,
+    "end_date": "2026-12-31",
+    "sun_hours_ytd": 2758.3,
     "clear_days_ytd": 68,
     "any_sun_days_ytd": 196,
-    "precip_in_ytd": 35.66,
+    "precip_in_ytd": 35.7,
     "oni_djf": -0.39,
     "oni_latest": 1.8,
     "historical_avg_sun_thru_day_of_year": null,
-    "historical_avg_sun_ytd": 3059.1,
-    "anomaly_hours_ytd": -305.8,
-    "anomaly_pct_ytd": -10.0
+    "historical_avg_sun_ytd": 3059.8,
+    "anomaly_hours_ytd": -301.5,
+    "anomaly_pct_ytd": -9.9
   }
 };
