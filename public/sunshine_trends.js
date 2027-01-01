@@ -4,8 +4,8 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     "latitude": 47.6062,
     "longitude": -122.3321,
     "period": "1950-2026",
-    "generated_at": "2026-12-31T14:14:03.437354",
-    "total_days_analyzed": 28124
+    "generated_at": "2027-01-01T14:48:20.184880",
+    "total_days_analyzed": 28125
   },
   "trends": {
     "total_sun_hours": {
@@ -18,12 +18,12 @@ window.SEATTLE_SUNSHINE_TRENDS = {
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": -1.5714,
+      "sens_slope_per_year": -1.5705,
       "sens_slope_per_decade": -15.71,
-      "sens_intercept": 6198.33,
-      "start_fitted_1950": 3134.1,
-      "end_fitted_2025": 3016.2,
-      "net_fitted_change_75yr": -117.9
+      "sens_intercept": 6196.41,
+      "start_fitted_1950": 3133.9,
+      "end_fitted_2025": 3016.1,
+      "net_fitted_change_75yr": -117.8
     },
     "clear_days": {
       "mann_kendall": {
@@ -112,20 +112,20 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     },
     "glorious_days": {
       "mann_kendall": {
-        "S": 278,
-        "var_S": 51650.67,
-        "z": 1.2188,
-        "p_value": 0.22291,
-        "tau": 0.095,
+        "S": 281,
+        "var_S": 51652.33,
+        "z": 1.232,
+        "p_value": 0.21795,
+        "tau": 0.096,
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": 0.1207,
-      "sens_slope_per_decade": 1.21,
-      "sens_intercept": -89.38,
+      "sens_slope_per_year": 0.122,
+      "sens_slope_per_decade": 1.22,
+      "sens_intercept": -91.9,
       "start_fitted_1950": 146.0,
-      "end_fitted_2025": 155.0,
-      "net_fitted_change_75yr": 9.1
+      "end_fitted_2025": 155.1,
+      "net_fitted_change_75yr": 9.2
     },
     "cloudy_days": {
       "mann_kendall": {
@@ -137,12 +137,12 @@ window.SEATTLE_SUNSHINE_TRENDS = {
         "trend": "no_trend",
         "significant_95": false
       },
-      "sens_slope_per_year": -0.0588,
-      "sens_slope_per_decade": -0.59,
-      "sens_intercept": 306.06,
+      "sens_slope_per_year": -0.0625,
+      "sens_slope_per_decade": -0.62,
+      "sens_intercept": 313.25,
       "start_fitted_1950": 191.4,
-      "end_fitted_2025": 187.0,
-      "net_fitted_change_75yr": -4.4
+      "end_fitted_2025": 186.7,
+      "net_fitted_change_75yr": -4.7
     },
     "dry_days": {
       "mann_kendall": {
@@ -313,11 +313,11 @@ window.SEATTLE_SUNSHINE_TRENDS = {
   "enso_attribution": {
     "regression": {
       "formula": "Total_Sun_Hours = b0 + b1*(Year - 1950) + b2*(Winter_ONI)",
-      "b0_baseline_1950": 3121.2091,
-      "b1_secular_slope_hrs_per_yr": -1.5934,
-      "b1_secular_slope_hrs_per_decade": -15.93,
-      "b2_enso_sensitivity_hrs_per_degC": 5.7894,
-      "r2": 0.0747,
+      "b0_baseline_1950": 3121.1814,
+      "b1_secular_slope_hrs_per_yr": -1.5923,
+      "b1_secular_slope_hrs_per_decade": -15.92,
+      "b2_enso_sensitivity_hrs_per_degC": 5.7831,
+      "r2": 0.0746,
       "interpretation": "Holding ENSO constant, Seattle's secular climate warming trend adds ~-15.9 hours of sunshine per decade. Each +1.0\u00b0C winter El Ni\u00f1o anomaly contributes ~5.8 additional sunshine hours to the year."
     },
     "stats_by_phase": {
@@ -358,9 +358,9 @@ window.SEATTLE_SUNSHINE_TRENDS = {
       },
       "Super El Ni\u00f1o": {
         "count": 7,
-        "avg_sun_hours": 3025.2,
+        "avg_sun_hours": 3025.4,
         "avg_clear_days": 61.0,
-        "avg_any_sun_days": 173.1,
+        "avg_any_sun_days": 173.3,
         "avg_precip_in": 52.4
       }
     }
@@ -2308,25 +2308,49 @@ window.SEATTLE_SUNSHINE_TRENDS = {
       "year": 2026,
       "days_count": 365,
       "is_complete_year": true,
-      "total_sun_hours": 2758.3,
+      "total_sun_hours": 2759.4,
       "avg_sun_hours_per_day": 7.56,
-      "avg_sun_pct_daylight": 57.9,
+      "avg_sun_pct_daylight": 58.0,
       "avg_cloud_pct": 62.4,
       "total_rad_gj": 4.7,
-      "total_precip_in": 35.7,
+      "total_precip_in": 35.69,
       "avg_tmax_f": 60.4,
       "clear_days": 68,
-      "partly_cloudy_days": 128,
-      "cloudy_days": 169,
-      "any_sun_days": 196,
+      "partly_cloudy_days": 129,
+      "cloudy_days": 168,
+      "any_sun_days": 197,
       "sun_break_days": 309,
       "half_sunny_days": 224,
-      "mostly_sunny_days": 170,
-      "glorious_days": 144,
-      "dry_days": 229,
+      "mostly_sunny_days": 171,
+      "glorious_days": 145,
+      "dry_days": 230,
       "oni_annual_avg": 1.15,
       "oni_winter_djf": -0.39,
       "enso_phase": "Super El Ni\u00f1o"
+    },
+    {
+      "year": 2027,
+      "days_count": 1,
+      "is_complete_year": false,
+      "total_sun_hours": 3.9,
+      "avg_sun_hours_per_day": 3.94,
+      "avg_sun_pct_daylight": 46.2,
+      "avg_cloud_pct": 76.0,
+      "total_rad_gj": 0.0,
+      "total_precip_in": 0.0,
+      "avg_tmax_f": 47.1,
+      "clear_days": 0,
+      "partly_cloudy_days": 0,
+      "cloudy_days": 1,
+      "any_sun_days": 0,
+      "sun_break_days": 1,
+      "half_sunny_days": 0,
+      "mostly_sunny_days": 0,
+      "glorious_days": 0,
+      "dry_days": 1,
+      "oni_annual_avg": 0.0,
+      "oni_winter_djf": 0.0,
+      "enso_phase": "Neutral"
     }
   ],
   "seasonal_records": [
@@ -6941,15 +6965,15 @@ window.SEATTLE_SUNSHINE_TRENDS = {
     "days_recorded": 365,
     "start_date": "2026-01-01",
     "end_date": "2026-12-31",
-    "sun_hours_ytd": 2758.3,
+    "sun_hours_ytd": 2759.4,
     "clear_days_ytd": 68,
-    "any_sun_days_ytd": 196,
-    "precip_in_ytd": 35.7,
+    "any_sun_days_ytd": 197,
+    "precip_in_ytd": 35.69,
     "oni_djf": -0.39,
     "oni_latest": 1.8,
     "historical_avg_sun_thru_day_of_year": null,
     "historical_avg_sun_ytd": 3059.8,
-    "anomaly_hours_ytd": -301.5,
-    "anomaly_pct_ytd": -9.9
+    "anomaly_hours_ytd": -300.5,
+    "anomaly_pct_ytd": -9.8
   }
 };
